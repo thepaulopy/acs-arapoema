@@ -708,26 +708,38 @@ export default function Home() {
         </div>
       </main>
 
-      {/* Rodapé */}
-      <footer className="bg-[#173E91] text-white/80 text-xs py-4 mt-8">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2 text-center sm:text-left">
-          <span>Prefeitura de Arapoema • Secretaria Municipal de Saúde</span>
-          <div className="flex items-center gap-4">
-            <a
-              href="/privacidade"
-              className="text-white/90 hover:text-white underline"
-            >
-              Política de Privacidade
-            </a>
-            <a
-              href="/admin"
-              className="text-white/90 hover:text-white underline"
-            >
-              Acesso Administrativo
-            </a>
-          </div>
-        </div>
-      </footer>
+      
+{/* Rodapé */}
+<footer className="bg-[#173E91] text-white/80 text-xs py-4 mt-8">
+  <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-3 text-center sm:text-left">
+
+    <div className="flex flex-col gap-1">
+      <span>
+        Prefeitura de Arapoema • Secretaria Municipal de Saúde
+      </span>
+      <span className="text-white/60">
+        Desenvolvido por <strong className="text-white/90 font-medium">Paulo André Lima Dias</strong> • 2026
+      </span>
     </div>
-  );
+
+    <div className="flex items-center gap-4">
+      <a
+        href="/privacidade"
+        className="text-white/90 hover:text-white underline"
+      >
+        Política de Privacidade
+      </a>
+
+      <a
+        href="/admin"
+        className="text-white/90 hover:text-white underline"
+      >
+        Acesso Administrativo
+      </a>
+    </div>
+
+  </div>
+</footer>
+</div>
+);
 }
