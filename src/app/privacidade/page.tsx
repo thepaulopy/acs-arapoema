@@ -139,31 +139,58 @@ export default function PoliticaPrivacidadePage() {
             </p>
             <div className="bg-[#F5F8FC] rounded-xl p-4 border border-slate-200/80 text-sm space-y-1">
               <p>
-                <strong>Encarregado(a) de Dados (DPO):</strong>{" "}
-                <em>[Nome do(a) Encarregado(a) / Setor responsável]</em>
-              </p>
-              <p>
-                <strong>E-mail institucional:</strong>{" "}
-                <em>[e-mail oficial da Prefeitura ou da Saúde]</em>
-              </p>
-              <p>
-                <strong>Atendimento presencial / Telefone:</strong>{" "}
-                <em>[Endereço e telefone oficiais em Arapoema - TO]</em>
-              </p>
-            </div>
-          </section>
-        </article>
-      </main>
+                
+<strong>Encarregado(a) de Dados (DPO):</strong>{" "}
+<em>A confirmar junto à Prefeitura Municipal de Arapoema.</em>
+</p>
 
-      {/* Rodapé */}
-      <footer className="bg-[#173E91] text-white/80 text-xs py-5 mt-12 border-t-2 border-[#0879B9]">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
-          <span>Prefeitura Municipal de Arapoema - TO • Consulta Pública</span>
-          <Link href="/" className="text-white hover:underline font-medium">
-            Página Inicial
-          </Link>
-        </div>
-      </footer>
+<p>
+  <strong>E-mail institucional:</strong>{" "}
+  <a
+    href="mailto:pmarapoema@gmail.com"
+    className="text-blue-700 hover:underline"
+  >
+    pmarapoema@gmail.com
+  </a>
+</p>
+
+<p>
+  <strong>Atendimento presencial / Telefone:</strong>{" "}
+  Avenida dos Garimpeiros, Lote 1017, Centro,
+  Arapoema - TO, CEP 77780-000.
+  Telefone: (63) 3435-1792.
+</p>
+</div>
+</section>
+</article>
+</main>
+
+{/* Rodapé */}
+<footer className="bg-[#173E91] text-white/80 text-xs py-5 mt-12 border-t-2 border-[#0879B9]">
+  <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-3 text-center sm:text-left">
+
+    <div className="flex flex-col gap-1">
+      <span>
+        Prefeitura Municipal de Arapoema - TO • Consulta Pública
+      </span>
+      <span className="text-white/60">
+        Desenvolvido por{" "}
+        <strong className="text-white/90 font-medium">
+          Paulo André Lima Dias
+        </strong>{" "}
+        • 2026
+      </span>
     </div>
-  );
+
+    <Link
+      href="/"
+      className="text-white hover:underline font-medium"
+    >
+      Página Inicial
+    </Link>
+
+  </div>
+</footer>
+</div>
+);
 }
